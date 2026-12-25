@@ -1,0 +1,18 @@
+Command:
+javac ticket_queue.java self_check.java
+java SelfCheck
+
+Output:
+Self-check for TicketQueue (fictional help-desk tickets)
+PASS  a new queue is empty
+PASS  size is 1 after one add
+PASS  serving order is first-in, first-out
+PASS  size decreases after next()
+PASS  queue accepts exactly its capacity
+PASS  adding to a full queue is rejected
+PASS  blank ticket is rejected
+PASS  null ticket is rejected
+PASS  next() on an empty queue is rejected
+9 passed, 0 failed, 9 checks in total.
+
+Process exit status: 0
