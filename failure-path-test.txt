@@ -1,0 +1,9 @@
+Negative-path verification:
+A temporary test copy was changed so that one check deliberately failed.
+
+Observed summary:
+8 passed, 1 failed, 9 checks in total.
+
+Observed process exit status: 1
+
+The submitted self_check.java is the clean all-passing version; the deliberate failure was tested separately and is not left in the submitted source.
